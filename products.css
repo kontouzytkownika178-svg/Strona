@@ -1,0 +1,230 @@
+.prod-discord-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+    background: linear-gradient(135deg, rgba(88, 101, 242, 0.12), transparent);
+    border: 1px solid rgba(88, 101, 242, 0.3);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.prod-discord-banner:hover {
+    border-color: rgba(88, 101, 242, 0.55);
+    transform: translateY(-2px);
+}
+
+.prod-discord-banner > .fab { font-size: 28px; color: #5865f2; }
+
+.prod-discord-text { flex: 1; }
+
+.prod-discord-text strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 2px;
+}
+
+.prod-discord-text span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.prod-discord-banner > .fa-arrow-up-right {
+    color: var(--muted);
+    transition: transform 0.2s;
+}
+
+.prod-discord-banner:hover > .fa-arrow-up-right {
+    transform: translate(3px, -3px);
+    color: var(--text);
+}
+
+.pricing-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 36px;
+}
+
+.pricing-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.25s, transform 0.25s, background 0.25s;
+}
+
+.pricing-row:hover {
+    border-color: var(--border-hover);
+    background: var(--surface-2);
+    transform: translateX(6px);
+}
+
+.pricing-row-featured {
+    border-color: rgba(88, 101, 242, 0.35);
+    background: linear-gradient(90deg, rgba(88, 101, 242, 0.08), var(--surface));
+}
+
+.pricing-row-lifetime {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.pricing-badge {
+    position: absolute;
+    top: -10px;
+    right: 24px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 100px;
+}
+
+.pricing-row-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.pricing-num {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.15);
+    min-width: 40px;
+}
+
+.pricing-row h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 4px;
+}
+
+.pricing-hint {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+}
+
+.pricing-row-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+.pricing-usd {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.pricing-pln {
+    font-size: 13px;
+    color: var(--muted);
+    min-width: 60px;
+}
+
+.pricing-buy {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border-hover);
+    border-radius: 10px;
+    padding: 10px 22px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.pricing-buy:hover {
+    background: rgba(88, 101, 242, 0.2);
+    border-color: rgba(88, 101, 242, 0.4);
+    transform: scale(1.04);
+}
+
+.pricing-buy-glow {
+    background: rgba(88, 101, 242, 0.2);
+    border-color: rgba(88, 101, 242, 0.4);
+}
+
+.pricing-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+}
+
+.pricing-features li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.pricing-features i { font-size: 11px; color: rgba(255,255,255,0.4); }
+
+.payments-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.payments-bar > span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.payments-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.payments-tags span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 12px;
+}
+
+@media (max-width: 700px) {
+    .pricing-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pricing-row-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+}

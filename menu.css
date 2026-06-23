@@ -1,0 +1,550 @@
+:root {
+    --gui-bg: #0a0a0a;
+    --gui-panel: #111111;
+    --gui-border: rgba(255, 255, 255, 0.08);
+    --gui-accent: #3b82f6;
+    --gui-text: #ffffff;
+    --gui-muted: #6b7280;
+    --gui-row-hover: rgba(255, 255, 255, 0.03);
+}
+
+.menu-shell {
+    max-width: 960px;
+}
+
+.gui-showcase {
+    border: 1px solid var(--border);
+    border-radius: calc(var(--radius) + 4px);
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+}
+
+.gui-window {
+    display: flex;
+    width: 100%;
+    min-height: 520px;
+    background: var(--gui-bg);
+    border: 1px solid var(--gui-border);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: none;
+    opacity: 1;
+    animation: none;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+/* ── Sidebar ── */
+.gui-sidebar {
+    width: 72px;
+    flex-shrink: 0;
+    background: #050505;
+    border-right: 1px solid var(--gui-border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 0 12px;
+    gap: 8px;
+}
+
+.gui-logo {
+    width: 52px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 6px;
+}
+
+.gui-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    flex: 1;
+    width: 100%;
+}
+
+.gui-nav-btn {
+    position: relative;
+    width: 100%;
+    height: 44px;
+    background: none;
+    border: none;
+    color: var(--gui-muted);
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+}
+
+.gui-nav-btn:hover {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.gui-nav-btn.active {
+    color: var(--gui-text);
+}
+
+.gui-nav-btn.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    background: var(--gui-accent);
+    border-radius: 0 2px 2px 0;
+}
+
+.gui-nav-bottom {
+    margin-top: auto;
+}
+
+.gui-nav-bottom.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    background: var(--gui-accent);
+    border-radius: 0 2px 2px 0;
+}
+
+/* ── Body ── */
+.gui-body {
+    flex: 1;
+    padding: 22px 24px 24px;
+    overflow-y: auto;
+    min-width: 0;
+}
+
+.gui-section {
+    display: none;
+}
+
+.gui-section.active {
+    display: block;
+    animation: guiFade 0.25s ease-out;
+}
+
+@keyframes guiFade {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.gui-header {
+    margin-bottom: 16px;
+}
+
+.gui-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gui-text);
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+}
+
+.gui-subtitle {
+    font-size: 13px;
+    color: var(--gui-muted);
+    margin: 0;
+}
+
+/* ── Tabs ── */
+.gui-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.gui-tab {
+    background: none;
+    border: none;
+    color: var(--gui-muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 7px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.gui-tab:hover {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.gui-tab.active {
+    background: #1a1a1a;
+    color: var(--gui-text);
+    border: 1px solid var(--gui-border);
+}
+
+.gui-tab-panel {
+    display: none;
+}
+
+.gui-tab-panel.active {
+    display: block;
+}
+
+/* ── Columns & Panels ── */
+.gui-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.gui-panel {
+    background: var(--gui-panel);
+    border: 1px solid var(--gui-border);
+    border-left: 2px solid var(--gui-accent);
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.gui-panel-single {
+    max-width: 420px;
+}
+
+.gui-panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gui-text);
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gui-border);
+}
+
+.gui-panel-head i {
+    font-size: 10px;
+    color: var(--gui-muted);
+}
+
+.gui-section-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--gui-muted);
+    margin: 14px 0 8px;
+    text-transform: uppercase;
+}
+
+.gui-section-label:first-of-type {
+    margin-top: 0;
+}
+
+/* ── Rows ── */
+.gui-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    gap: 12px;
+}
+
+.gui-row:last-child {
+    border-bottom: none;
+}
+
+.gui-row-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* ── Checkbox ── */
+.gui-checkbox {
+    width: 16px;
+    height: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+    background: #0d0d0d;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s, border-color 0.15s;
+    position: relative;
+}
+
+.gui-checkbox:hover {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.gui-checkbox.checked {
+    background: var(--gui-accent);
+    border-color: var(--gui-accent);
+}
+
+.gui-checkbox.checked::after {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 5px;
+    height: 9px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* ── Keybind ── */
+.gui-keybind {
+    background: #1a1a1a;
+    border: 1px solid var(--gui-border);
+    border-radius: 5px;
+    color: var(--gui-muted);
+    font-family: inherit;
+    font-size: 12px;
+    padding: 4px 12px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+    flex-shrink: 0;
+}
+
+.gui-keybind:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.gui-keybind.listening {
+    border-color: var(--gui-accent);
+    color: var(--gui-accent);
+}
+
+/* ── Color picker preview ── */
+.gui-color {
+    width: 18px;
+    height: 18px;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* ── Sliders ── */
+.gui-slider-row {
+    padding: 10px 0;
+}
+
+.gui-slider-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 8px;
+}
+
+.gui-slider-val {
+    color: var(--gui-muted);
+    font-size: 12px;
+}
+
+.gui-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px;
+    background: #1e1e1e;
+    border-radius: 2px;
+    outline: none;
+    cursor: pointer;
+}
+
+.gui-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--gui-accent);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+    cursor: pointer;
+}
+
+.gui-slider::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--gui-accent);
+    cursor: pointer;
+}
+
+.gui-slider::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: linear-gradient(to right, var(--gui-accent) var(--pct, 50%), #1e1e1e var(--pct, 50%));
+}
+
+/* ── Buttons ── */
+.gui-action-btn {
+    display: block;
+    width: 100%;
+    background: #1a1a1a;
+    border: 1px solid var(--gui-border);
+    border-radius: 6px;
+    color: rgba(255, 255, 255, 0.85);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.gui-action-btn:hover {
+    background: #222;
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.gui-action-danger {
+    color: #f87171;
+    margin-top: 20px;
+}
+
+.gui-action-danger:hover {
+    background: rgba(248, 113, 113, 0.08);
+    border-color: rgba(248, 113, 113, 0.3);
+}
+
+/* ── Search & Lists ── */
+.gui-search {
+    width: 100%;
+    box-sizing: border-box;
+    background: #0d0d0d;
+    border: 1px solid var(--gui-border);
+    border-radius: 6px;
+    color: var(--gui-text);
+    font-family: inherit;
+    font-size: 13px;
+    padding: 9px 12px;
+    margin-bottom: 10px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.gui-search::placeholder {
+    color: var(--gui-muted);
+}
+
+.gui-search:focus {
+    border-color: rgba(59, 130, 246, 0.5);
+}
+
+.gui-player-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-height: 280px;
+    overflow-y: auto;
+}
+
+.gui-player-item {
+    padding: 9px 12px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.gui-player-item:hover {
+    background: var(--gui-row-hover);
+}
+
+.gui-player-item.selected {
+    background: rgba(59, 130, 246, 0.15);
+    color: #fff;
+}
+
+.gui-empty-state {
+    font-size: 13px;
+    color: var(--gui-muted);
+    text-align: center;
+    padding: 40px 0;
+    margin: 0;
+}
+
+.gui-profiles-empty {
+    min-height: 200px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+    .gui-window {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .gui-sidebar {
+        width: 100%;
+        flex-direction: row;
+        padding: 10px 14px;
+        gap: 4px;
+        border-right: none;
+        border-bottom: 1px solid var(--gui-border);
+    }
+
+    .gui-logo {
+        width: 36px;
+        margin: 0 8px 0 0;
+    }
+
+    .gui-nav {
+        flex-direction: row;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .gui-nav-btn {
+        width: 44px;
+        height: 40px;
+    }
+
+    .gui-nav-btn.active::before {
+        left: 8px;
+        right: 8px;
+        top: auto;
+        bottom: 0;
+        width: auto;
+        height: 3px;
+        border-radius: 2px 2px 0 0;
+    }
+
+    .gui-nav-bottom {
+        margin-left: auto;
+    }
+
+    .gui-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .gui-body {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gui-tabs {
+        flex-wrap: wrap;
+    }
+
+    .gui-title {
+        font-size: 18px;
+    }
+}

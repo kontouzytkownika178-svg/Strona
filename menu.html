@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Bypass - Menu</title>
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="subpage.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">
+            <img src="assets/logo.png" alt="" class="topbar-logo">
+            <span class="brand-text">GHOST<span class="brand-dim">BYPASS</span></span>
+        </a>
+        <nav id="main-nav" class="topbar-nav">
+            <a href="index.html" class="nav-pill" data-i18n="nav_home">Home</a>
+            <a href="products.html" class="nav-pill" data-i18n="nav_products">Produkty</a>
+            <a href="menu.html" class="nav-pill active" data-i18n="nav_menu">Menu</a>
+            <a href="info.html" class="nav-pill" data-i18n="nav_info">Info</a>
+        </nav>
+        <div class="topbar-actions">
+            <div class="language-switcher-container">
+                <button class="language-switcher-button" type="button">PL</button>
+                <div class="language-dropdown-menu">
+                    <a href="#" class="language-option" data-lang="en">EN</a>
+                    <a href="#" class="language-option" data-lang="pl">PL</a>
+                </div>
+            </div>
+            <a href="https://dsc.gg/ghostbypass" class="topbar-discord" data-discord target="_blank" rel="noopener noreferrer"><i class="fab fa-discord"></i></a>
+        </div>
+    </header>
+
+    <button id="hamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+
+    <main class="page-shell menu-shell">
+        <div class="page-header anim-up" style="--d:0.1s">
+            <p class="page-tag">GUI PREVIEW</p>
+            <h1 class="page-title" data-i18n="nav_menu">Menu</h1>
+            <p class="page-sub" data-i18n="menu_sub">Podgląd interaktywnego menu Ghost Bypass</p>
+        </div>
+
+        <div class="gui-showcase anim-up" style="--d:0.25s">
+        <div class="gui-window">
+            <aside class="gui-sidebar">
+                <img src="assets/logo.png" alt="Ghost Bypass" class="gui-logo">
+                <nav class="gui-nav">
+                    <button class="gui-nav-btn active" data-section="combat" title="Combat">
+                        <i class="fas fa-crosshairs"></i>
+                    </button>
+                    <button class="gui-nav-btn" data-section="visuals" title="Visuals">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                    <button class="gui-nav-btn" data-section="misc" title="Misc">
+                        <i class="fas fa-shield-halved"></i>
+                    </button>
+                    <button class="gui-nav-btn" data-section="entity" title="Entity">
+                        <i class="fas fa-user-group"></i>
+                    </button>
+                </nav>
+                <button class="gui-nav-btn gui-nav-bottom" data-section="settings" title="Settings" type="button">
+                    <i class="fas fa-gear"></i>
+                </button>
+            </aside>
+
+            <div class="gui-body">
+                <!-- COMBAT -->
+                <section class="gui-section active" data-section="combat">
+                    <div class="gui-header">
+                        <h1 class="gui-title">Combat</h1>
+                        <p class="gui-subtitle">Silent Aim and Trigger Bot</p>
+                    </div>
+                    <div class="gui-tabs">
+                        <button class="gui-tab" data-tab="silent-aim">Silent Aim</button>
+                        <button class="gui-tab active" data-tab="trigger-bot">Trigger Bot</button>
+                    </div>
+                    <div class="gui-tab-panel" data-tab="silent-aim">
+                        <div class="gui-columns">
+                            <div class="gui-panel">
+                                <div class="gui-row"><span>Silent Aim</span><div class="gui-row-right"><button class="gui-keybind">None</button><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Visible Only</span><div class="gui-checkbox checked"></div></div>
+                                <div class="gui-row"><span>Target NPC</span><div class="gui-checkbox"></div></div>
+                            </div>
+                            <div class="gui-panel">
+                                <div class="gui-panel-head"><span>Tuning</span><i class="fas fa-chevron-down"></i></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>FOV</span><span class="gui-slider-val">45px</span></div><input type="range" class="gui-slider" min="5" max="180" value="45" data-suffix="px"></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>Max Distance</span><span class="gui-slider-val">250m</span></div><input type="range" class="gui-slider" min="50" max="500" value="250" data-suffix="m"></div>
+                                <div class="gui-row"><span>Show FOV</span><div class="gui-checkbox checked"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gui-tab-panel active" data-tab="trigger-bot">
+                        <div class="gui-columns">
+                            <div class="gui-panel">
+                                <div class="gui-row"><span>Trigger Bot</span><div class="gui-row-right"><button class="gui-keybind">None</button><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Visible Only</span><div class="gui-checkbox"></div></div>
+                                <div class="gui-row"><span>Target NPC</span><div class="gui-checkbox"></div></div>
+                            </div>
+                            <div class="gui-panel">
+                                <div class="gui-panel-head"><span>Tuning</span><i class="fas fa-chevron-down"></i></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>FOV</span><span class="gui-slider-val">20px</span></div><input type="range" class="gui-slider" min="5" max="180" value="20" data-suffix="px"></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>Max Distance</span><span class="gui-slider-val">200m</span></div><input type="range" class="gui-slider" min="50" max="500" value="200" data-suffix="m"></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>Reaction Time</span><span class="gui-slider-val">0ms</span></div><input type="range" class="gui-slider" min="0" max="500" value="0" data-suffix="ms"></div>
+                                <div class="gui-row"><span>Show FOV</span><div class="gui-checkbox"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- VISUALS -->
+                <section class="gui-section" data-section="visuals">
+                    <div class="gui-header">
+                        <h1 class="gui-title">Visuals</h1>
+                        <p class="gui-subtitle">Player and Vehicle ESP</p>
+                    </div>
+                    <div class="gui-tabs">
+                        <button class="gui-tab active" data-tab="player-esp">Player ESP</button>
+                        <button class="gui-tab" data-tab="vehicle-esp">Vehicle ESP</button>
+                    </div>
+                    <div class="gui-tab-panel active" data-tab="player-esp">
+                        <div class="gui-columns">
+                            <div class="gui-panel">
+                                <div class="gui-row"><span>Enabled</span><div class="gui-row-right"><button class="gui-keybind">None</button><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Box ESP</span><div class="gui-row-right"><div class="gui-color" style="background:#fff"></div><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Corner Box</span><div class="gui-row-right"><div class="gui-color" style="background:#00bfff"></div><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Filled Box</span><div class="gui-row-right"><div class="gui-color" style="background:#333"></div><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Skeleton</span><div class="gui-row-right"><div class="gui-color" style="background:#fff"></div><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-row"><span>Head ESP</span><div class="gui-row-right"><div class="gui-color" style="background:#fff"></div><div class="gui-checkbox"></div></div></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>Head Size</span><span class="gui-slider-val">3.0</span></div><input type="range" class="gui-slider" min="1" max="10" step="0.1" value="3" data-suffix=""></div>
+                            </div>
+                            <div class="gui-panel">
+                                <div class="gui-panel-head"><span>Extras</span><i class="fas fa-chevron-down"></i></div>
+                                <div class="gui-row"><span>Show Local Player</span><div class="gui-checkbox"></div></div>
+                                <div class="gui-row"><span>Show NPCs</span><div class="gui-checkbox checked"></div></div>
+                                <div class="gui-row"><span>Show Dead</span><div class="gui-checkbox checked"></div></div>
+                                <div class="gui-row"><span>Visible Only</span><div class="gui-checkbox"></div></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>Render Distance</span><span class="gui-slider-val">200m</span></div><input type="range" class="gui-slider" min="50" max="500" value="200" data-suffix="m"></div>
+                                <div class="gui-row"><span>Name ESP</span><div class="gui-checkbox"></div></div>
+                                <div class="gui-slider-row"><div class="gui-slider-label"><span>Name Size</span><span class="gui-slider-val">14px</span></div><input type="range" class="gui-slider" min="8" max="24" value="14" data-suffix="px"></div>
+                                <div class="gui-row"><span>Name Color</span><div class="gui-color" style="background:#fff"></div></div>
+                                <div class="gui-row"><span>Health Color</span><div class="gui-color" style="background:#fff"></div></div>
+                                <div class="gui-row"><span>Armor Color</span><div class="gui-color" style="background:#00ff66"></div></div>
+                                <div class="gui-row"><span>Health Bar</span><div class="gui-checkbox"></div></div>
+                                <div class="gui-row"><span>Armor Bar</span><div class="gui-checkbox"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gui-tab-panel" data-tab="vehicle-esp">
+                        <div class="gui-panel gui-panel-single">
+                            <div class="gui-row"><span>Enabled</span><div class="gui-checkbox"></div></div>
+                            <div class="gui-row"><span>Ignore Occupied</span><div class="gui-checkbox"></div></div>
+                            <div class="gui-row"><span>Name ESP</span><div class="gui-checkbox"></div></div>
+                            <div class="gui-row"><span>Marker ESP</span><div class="gui-checkbox"></div></div>
+                            <div class="gui-row"><span>Distance ESP</span><div class="gui-checkbox"></div></div>
+                            <div class="gui-row"><span>Vehicle ESP Color</span><div class="gui-color" style="background:#fff"></div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MISC -->
+                <section class="gui-section" data-section="misc">
+                    <div class="gui-header">
+                        <h1 class="gui-title">Misc</h1>
+                        <p class="gui-subtitle">Exploits and keybinds</p>
+                    </div>
+                    <div class="gui-columns">
+                        <div class="gui-panel">
+                            <div class="gui-panel-head"><span>Local Player</span><i class="fas fa-chevron-down"></i></div>
+                            <p class="gui-section-label">MOVEMENT</p>
+                            <div class="gui-row"><span>Noclip</span><div class="gui-checkbox"></div></div>
+                            <div class="gui-row"><span>Noclip Key (Toggle)</span><button class="gui-keybind">None</button></div>
+                            <div class="gui-slider-row"><div class="gui-slider-label"><span>Noclip Speed</span><span class="gui-slider-val">2.00m/s</span></div><input type="range" class="gui-slider" min="0.5" max="10" step="0.1" value="2" data-suffix="m/s" data-decimals="2"></div>
+                            <p class="gui-section-label">KEYBINDS</p>
+                            <div class="gui-row"><span>God Mode (Toggle)</span><button class="gui-keybind">None</button></div>
+                        </div>
+                        <div class="gui-panel">
+                            <div class="gui-panel-head"><span>World &amp; Teleport</span><i class="fas fa-chevron-down"></i></div>
+                            <p class="gui-section-label">TELEPORT</p>
+                            <button class="gui-action-btn" type="button">Teleport to Waypoint</button>
+                            <div class="gui-row"><span>TP Waypoint Key</span><button class="gui-keybind">None</button></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ENTITY -->
+                <section class="gui-section" data-section="entity">
+                    <div class="gui-header">
+                        <h1 class="gui-title">Entity</h1>
+                        <p class="gui-subtitle">Player List</p>
+                    </div>
+                    <div class="gui-columns">
+                        <div class="gui-panel">
+                            <div class="gui-panel-head"><span>Players</span><i class="fas fa-chevron-down"></i></div>
+                            <input type="text" class="gui-search" placeholder="Search [ID]">
+                            <div class="gui-player-list">
+                                <div class="gui-player-item" data-id="42">Player_42</div>
+                                <div class="gui-player-item" data-id="117">xGhost_117</div>
+                                <div class="gui-player-item" data-id="8">Admin_08</div>
+                            </div>
+                        </div>
+                        <div class="gui-panel">
+                            <div class="gui-panel-head"><span>Actions</span><i class="fas fa-chevron-down"></i></div>
+                            <p class="gui-empty-state" id="entity-empty">Player not Selected</p>
+                            <div class="gui-actions hidden" id="entity-actions">
+                                <button class="gui-action-btn" type="button">Teleport to Player</button>
+                                <button class="gui-action-btn" type="button">Copy Outfit</button>
+                                <button class="gui-action-btn gui-action-danger" type="button">Crash Player</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SETTINGS -->
+                <section class="gui-section" data-section="settings">
+                    <div class="gui-header">
+                        <h1 class="gui-title">Settings</h1>
+                        <p class="gui-subtitle">Configs and Cheat Settings</p>
+                    </div>
+                    <div class="gui-tabs">
+                        <button class="gui-tab active" data-tab="configs">Configs</button>
+                        <button class="gui-tab" data-tab="settings-misc">Misc</button>
+                    </div>
+                    <div class="gui-tab-panel active" data-tab="configs">
+                        <div class="gui-columns">
+                            <div class="gui-panel">
+                                <div class="gui-panel-head"><span>Profiles [0/3]</span><i class="fas fa-chevron-down"></i></div>
+                                <div class="gui-profiles-empty"></div>
+                            </div>
+                            <div class="gui-panel">
+                                <div class="gui-panel-head"><span>Actions</span><i class="fas fa-chevron-down"></i></div>
+                                <input type="text" class="gui-search" placeholder="Config Name">
+                                <button class="gui-action-btn" type="button">Create Config</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gui-tab-panel" data-tab="settings-misc">
+                        <div class="gui-panel gui-panel-single">
+                            <div class="gui-panel-head"><span>Menu Options</span><i class="fas fa-chevron-down"></i></div>
+                            <div class="gui-row"><span>Theme Accent</span><div class="gui-color" style="background:#fff"></div></div>
+                            <p class="gui-section-label">OVERLAY</p>
+                            <div class="gui-row"><span>Watermark</span><div class="gui-checkbox checked"></div></div>
+                            <div class="gui-row"><span>Spectator List</span><div class="gui-checkbox"></div></div>
+                            <button class="gui-action-btn gui-action-danger" type="button">Unload Cheat</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>

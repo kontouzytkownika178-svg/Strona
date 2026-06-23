@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Bypass - Info</title>
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="info.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">
+            <img src="assets/logo.png" alt="" class="topbar-logo">
+            <span class="brand-text">GHOST<span class="brand-dim">BYPASS</span></span>
+        </a>
+        <nav id="main-nav" class="topbar-nav">
+            <a href="index.html" class="nav-pill" data-i18n="nav_home">Home</a>
+            <a href="products.html" class="nav-pill" data-i18n="nav_products">Produkty</a>
+            <a href="menu.html" class="nav-pill" data-i18n="nav_menu">Menu</a>
+            <a href="info.html" class="nav-pill active" data-i18n="nav_info">Info</a>
+        </nav>
+        <div class="topbar-actions">
+            <div class="language-switcher-container">
+                <button class="language-switcher-button" type="button">PL</button>
+                <div class="language-dropdown-menu">
+                    <a href="#" class="language-option" data-lang="en">EN</a>
+                    <a href="#" class="language-option" data-lang="pl">PL</a>
+                </div>
+            </div>
+            <a href="https://dsc.gg/ghostbypass" class="topbar-discord" data-discord target="_blank" rel="noopener noreferrer"><i class="fab fa-discord"></i></a>
+        </div>
+    </header>
+
+    <button id="hamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+
+    <main class="page-shell">
+        <div class="page-header anim-up" style="--d:0.1s">
+            <p class="page-tag" data-i18n="info_tag">GHOST BYPASS</p>
+            <h1 class="page-title" data-i18n="info_heading">Najbardziej zaawansowane rozwiązanie na rynku.</h1>
+            <p class="page-sub" data-i18n="info_sub">Stworzone dla tych, którzy wymagają najwyższej jakości i niezawodności.</p>
+        </div>
+
+        <div class="info-timeline">
+            <div class="info-timeline-item anim-up" style="--d:0.2s">
+                <div class="info-num">01</div>
+                <div class="info-content">
+                    <div class="info-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 data-i18n="card1_title">Maksymalna ochrona</h3>
+                    <p data-i18n="card1_desc">Zaawansowana architektura zapewniająca pełną ochronę i stabilność. Zero kompromisów w kwestii bezpieczeństwa i wydajności.</p>
+                </div>
+            </div>
+            <div class="info-timeline-item anim-up" style="--d:0.3s">
+                <div class="info-num">02</div>
+                <div class="info-content">
+                    <div class="info-icon"><i class="fas fa-microchip"></i></div>
+                    <h3 data-i18n="card2_title">Architektura niskopoziomowa</h3>
+                    <p data-i18n="card2_desc">Zbudowane od podstaw z własnym stosem technologicznym. Optymalizacja na każdym poziomie — szybkość i niezawodność w jednym.</p>
+                </div>
+            </div>
+            <div class="info-timeline-item anim-up" style="--d:0.4s">
+                <div class="info-num">03</div>
+                <div class="info-content">
+                    <div class="info-icon"><i class="fas fa-eye-slash"></i></div>
+                    <h3 data-i18n="card3_title">Tryb niewidoczności</h3>
+                    <p data-i18n="card3_desc">Aktywna ochrona przed wykrywaniem. Działasz w tle bez zostawiania śladów — pełna dyskrecja w każdej sytuacji.</p>
+                </div>
+            </div>
+            <div class="info-timeline-item anim-up" style="--d:0.5s">
+                <div class="info-num">04</div>
+                <div class="info-content">
+                    <div class="info-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h3 data-i18n="card4_title">Ciągłe aktualizacje</h3>
+                    <p data-i18n="card4_desc">Nasz zespół monitoruje zmiany 24/7. Każda aktualizacja jest wdrażana w ciągu godzin — jesteś zawsze na bieżąco.</p>
+                </div>
+            </div>
+            <div class="info-timeline-item anim-up" style="--d:0.6s">
+                <div class="info-num">05</div>
+                <div class="info-content">
+                    <div class="info-icon"><i class="fas fa-terminal"></i></div>
+                    <h3 data-i18n="card5_title">Maskowanie procesów</h3>
+                    <p data-i18n="card5_desc">Wszystkie procesy są dynamicznie maskowane w czasie rzeczywistym. System wygląda całkowicie standardowo.</p>
+                </div>
+            </div>
+            <div class="info-timeline-item anim-up" style="--d:0.7s">
+                <div class="info-num">06</div>
+                <div class="info-content">
+                    <div class="info-icon"><i class="fas fa-video-slash"></i></div>
+                    <h3 data-i18n="card6_title">Ochrona przed nagrywaniem</h3>
+                    <p data-i18n="card6_desc">Pełna ochrona przed przechwytywaniem obrazu. Streamerzy widzą czysty output, podczas gdy Ty działasz swobodnie.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-cta anim-up" style="--d:0.8s">
+            <p data-i18n="info_cta_text">Gotowy, żeby dołączyć?</p>
+            <a href="https://dsc.gg/ghostbypass" class="discord-button" data-discord target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-discord"></i>
+                <span data-i18n="join_discord">Dołącz do Ghost Bypass</span>
+            </a>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

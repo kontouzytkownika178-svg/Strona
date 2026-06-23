@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Bypass</title>
+    <meta property="og:title" content="Ghost Bypass">
+    <meta property="og:description" content="Ghost Bypass — Official Website">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ghost Bypass">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="enter-screen">
+        <div id="enter-sheet">
+            <div class="enter-inner">
+                <img src="assets/logo.png" alt="Ghost Bypass" id="enter-logo">
+            </div>
+            <div class="enter-swipe-zone" id="enter-swipe-zone">
+                <div class="enter-chevrons" aria-hidden="true">
+                    <i class="fas fa-chevron-up"></i>
+                    <i class="fas fa-chevron-up"></i>
+                    <i class="fas fa-chevron-up"></i>
+                </div>
+                <p class="enter-swipe-text" data-i18n="enter_swipe">Przeciągnij w górę, aby wejść</p>
+                <div class="enter-progress-track">
+                    <div class="enter-progress-fill" id="enter-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">
+            <img src="assets/logo.png" alt="" class="topbar-logo">
+            <span class="brand-text">GHOST<span class="brand-dim">BYPASS</span></span>
+        </a>
+        <nav id="main-nav" class="topbar-nav">
+            <a href="index.html" class="nav-pill active" data-i18n="nav_home">Home</a>
+            <a href="products.html" class="nav-pill" data-i18n="nav_products">Produkty</a>
+            <a href="menu.html" class="nav-pill" data-i18n="nav_menu">Menu</a>
+            <a href="info.html" class="nav-pill" data-i18n="nav_info">Info</a>
+        </nav>
+        <div class="topbar-actions">
+            <div class="language-switcher-container">
+                <button class="language-switcher-button" type="button">PL</button>
+                <div class="language-dropdown-menu">
+                    <a href="#" class="language-option" data-lang="en">EN</a>
+                    <a href="#" class="language-option" data-lang="pl">PL</a>
+                </div>
+            </div>
+            <a href="https://dsc.gg/ghostbypass" class="topbar-discord" data-discord target="_blank" rel="noopener noreferrer" title="Discord">
+                <i class="fab fa-discord"></i>
+            </a>
+        </div>
+    </header>
+
+    <button id="hamburger" type="button" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <main class="home">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="hero-eyebrow anim-up" style="--d:0.1s">GHOST BYPASS — FIVEM</p>
+                <h1 class="hero-title anim-up" style="--d:0.2s">
+                    <span id="title-left">GHOST</span>
+                    <span class="hero-title-line"></span>
+                    <span id="title-right">BYPASS</span>
+                </h1>
+                <p class="hero-desc anim-up" style="--d:0.35s" data-i18n="hero_desc">Najbardziej zaawansowany bypass. Działaj w cieniu — zero śladów, pełna kontrola.</p>
+                <div class="hero-actions anim-up" style="--d:0.45s">
+                    <a href="https://dsc.gg/ghostbypass" class="btn btn-primary" data-discord target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-discord"></i>
+                        <span data-i18n="join_discord">Dołącz do Ghost Bypass</span>
+                    </a>
+                    <a href="products.html" class="btn btn-ghost" data-i18n="hero_cta">Zobacz cennik</a>
+                </div>
+                <p class="hero-discord anim-up" style="--d:0.55s">dsc.gg/ghostbypass</p>
+            </div>
+            <div class="hero-visual anim-up" style="--d:0.3s">
+                <div class="orbit orbit-1"></div>
+                <div class="orbit orbit-2"></div>
+                <div class="orbit orbit-3"></div>
+                <img src="assets/logo.png" alt="Ghost Bypass" class="hero-logo">
+            </div>
+        </section>
+
+        <section class="bento">
+            <a href="products.html" class="bento-card bento-wide anim-up" style="--d:0.5s">
+                <div class="bento-icon"><i class="fas fa-tags"></i></div>
+                <div>
+                    <h3 data-i18n="bento_price_title">Cennik</h3>
+                    <p data-i18n="bento_price_desc">7 / 31 / 90 dni i Lifetime — od $5.99</p>
+                </div>
+                <i class="fas fa-arrow-up-right bento-arrow"></i>
+            </a>
+            <a href="menu.html" class="bento-card anim-up" style="--d:0.6s">
+                <div class="bento-icon"><i class="fas fa-sliders"></i></div>
+                <div>
+                    <h3 data-i18n="nav_menu">Menu</h3>
+                    <p data-i18n="bento_menu_desc">Podgląd GUI</p>
+                </div>
+                <i class="fas fa-arrow-up-right bento-arrow"></i>
+            </a>
+            <a href="info.html" class="bento-card anim-up" style="--d:0.7s">
+                <div class="bento-icon"><i class="fas fa-shield-halved"></i></div>
+                <div>
+                    <h3 data-i18n="nav_info">Info</h3>
+                    <p data-i18n="bento_info_desc">Funkcje i zalety</p>
+                </div>
+                <i class="fas fa-arrow-up-right bento-arrow"></i>
+            </a>
+        </section>
+
+        <footer class="site-footer">
+            <div id="visitor-counter">
+                <i class="fas fa-eye"></i>
+                <span id="visitor-count">...</span>
+            </div>
+            <div class="footer-social">
+                <a href="https://dsc.gg/ghostbypass" class="footer-link" data-discord target="_blank" rel="noopener noreferrer"><i class="fab fa-discord"></i></a>
+                <a href="https://www.youtube.com/" class="footer-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

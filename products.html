@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Bypass - Produkty</title>
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">
+            <img src="assets/logo.png" alt="" class="topbar-logo">
+            <span class="brand-text">GHOST<span class="brand-dim">BYPASS</span></span>
+        </a>
+        <nav id="main-nav" class="topbar-nav">
+            <a href="index.html" class="nav-pill" data-i18n="nav_home">Home</a>
+            <a href="products.html" class="nav-pill active" data-i18n="nav_products">Produkty</a>
+            <a href="menu.html" class="nav-pill" data-i18n="nav_menu">Menu</a>
+            <a href="info.html" class="nav-pill" data-i18n="nav_info">Info</a>
+        </nav>
+        <div class="topbar-actions">
+            <div class="language-switcher-container">
+                <button class="language-switcher-button" type="button">PL</button>
+                <div class="language-dropdown-menu">
+                    <a href="#" class="language-option" data-lang="en">EN</a>
+                    <a href="#" class="language-option" data-lang="pl">PL</a>
+                </div>
+            </div>
+            <a href="https://dsc.gg/ghostbypass" class="topbar-discord" data-discord target="_blank" rel="noopener noreferrer"><i class="fab fa-discord"></i></a>
+        </div>
+    </header>
+
+    <button id="hamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+
+    <main class="page-shell">
+        <div class="page-header anim-up" style="--d:0.1s">
+            <p class="page-tag" data-i18n="prod_tag">GHOST BYPASS — CENNIK</p>
+            <h1 class="page-title" data-i18n="prod_heading">Wybierz okres dostępu.</h1>
+            <p class="page-sub" data-i18n="prod_sub">Setup wliczony w każdy zakup. Żadnych ukrytych opłat.</p>
+        </div>
+
+        <a href="https://dsc.gg/ghostbypass" class="prod-discord-banner anim-up" style="--d:0.2s" data-discord target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-discord"></i>
+            <div class="prod-discord-text">
+                <strong data-i18n="discord_banner_title">Kup na naszym Discordzie</strong>
+                <span>dsc.gg/ghostbypass</span>
+            </div>
+            <i class="fas fa-arrow-up-right"></i>
+        </a>
+
+        <div class="pricing-stack">
+            <div class="pricing-row anim-up" style="--d:0.25s">
+                <div class="pricing-row-left">
+                    <span class="pricing-num">01</span>
+                    <div>
+                        <h3 data-i18n="period_7d">7 Days Access</h3>
+                        <p class="pricing-hint" data-i18n="feat_setup">Setup w zestawie</p>
+                    </div>
+                </div>
+                <div class="pricing-row-right">
+                    <span class="pricing-usd">$5.99</span>
+                    <span class="pricing-pln">22 PLN</span>
+                    <a href="https://dsc.gg/ghostbypass" class="pricing-buy" data-discord data-i18n="prod_buy">Kup</a>
+                </div>
+            </div>
+
+            <div class="pricing-row pricing-row-featured anim-up" style="--d:0.35s">
+                <div class="pricing-badge" data-i18n="badge_popular">Popular</div>
+                <div class="pricing-row-left">
+                    <span class="pricing-num">02</span>
+                    <div>
+                        <h3 data-i18n="period_31d">31 Days Access</h3>
+                        <p class="pricing-hint" data-i18n="feat_cheat_included">Cheat w zestawie</p>
+                    </div>
+                </div>
+                <div class="pricing-row-right">
+                    <span class="pricing-usd">$9.99</span>
+                    <span class="pricing-pln">40 PLN</span>
+                    <a href="https://dsc.gg/ghostbypass" class="pricing-buy" data-discord data-i18n="prod_buy">Kup</a>
+                </div>
+            </div>
+
+            <div class="pricing-row anim-up" style="--d:0.45s">
+                <div class="pricing-row-left">
+                    <span class="pricing-num">03</span>
+                    <div>
+                        <h3 data-i18n="period_90d">90 Days Access</h3>
+                        <p class="pricing-hint" data-i18n="feat_kernel">Evasion na poziomie kernela</p>
+                    </div>
+                </div>
+                <div class="pricing-row-right">
+                    <span class="pricing-usd">$18.99</span>
+                    <span class="pricing-pln">70 PLN</span>
+                    <a href="https://dsc.gg/ghostbypass" class="pricing-buy" data-discord data-i18n="prod_buy">Kup</a>
+                </div>
+            </div>
+
+            <div class="pricing-row pricing-row-lifetime anim-up" style="--d:0.55s">
+                <div class="pricing-row-left">
+                    <span class="pricing-num">∞</span>
+                    <div>
+                        <h3 data-i18n="period_lifetime">Lifetime Access</h3>
+                        <p class="pricing-hint" data-i18n="feat_tutorial">Tutorial w zestawie</p>
+                    </div>
+                </div>
+                <div class="pricing-row-right">
+                    <span class="pricing-usd">$25.99</span>
+                    <span class="pricing-pln">100 PLN</span>
+                    <a href="https://dsc.gg/ghostbypass" class="pricing-buy pricing-buy-glow" data-discord data-i18n="prod_buy">Kup</a>
+                </div>
+            </div>
+        </div>
+
+        <ul class="pricing-features anim-up" style="--d:0.65s">
+            <li><i class="fas fa-check"></i> <span data-i18n="feat_kernel">Evasion na poziomie kernela</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="feat_screenshot">Ochrona przed screenshotami</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="feat_cheat_included">Cheat w zestawie</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="feat_setup">Setup w zestawie</span></li>
+        </ul>
+
+        <div class="payments-bar anim-up" style="--d:0.75s">
+            <span data-i18n="payments_label">Metody płatności</span>
+            <div class="payments-tags">
+                <span><i class="fab fa-paypal"></i> PayPal</span>
+                <span><i class="fas fa-credit-card"></i> BLIK</span>
+                <span><i class="fab fa-bitcoin"></i> Crypto</span>
+                <span><i class="fab fa-discord"></i> Discord</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
